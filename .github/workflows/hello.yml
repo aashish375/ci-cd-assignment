@@ -1,5 +1,3 @@
-name: Hello World!
-
 on:
   push:
     branches:
@@ -13,8 +11,8 @@ jobs:
         run: |
           echo "Hello World!"
 
-      - name :Print Date
-        run:date
+      - name: Print Date
+        run: date
 
-      - name:List Files
-        run:ls -l 
+      - name: List Files
+        run: ls -l
